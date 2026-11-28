@@ -4,7 +4,7 @@
 
 
 int main() {
-    auto problem = problem_1539();
+    auto problem = problem_3946();
     if (problem.test())
     {
         std::cout << "\n";

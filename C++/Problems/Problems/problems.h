@@ -865,6 +865,7 @@
 #include "problem_3913.h"
 #include "problem_3917.h"
 #include "problem_3942.h"
+#include "problem_3946.h"
 #include "problem_3951.h"
 #include "problem_3968.h"
 #include "problem_3974.h"

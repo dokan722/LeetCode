@@ -881,6 +881,7 @@ from Problems.problem3904 import Problem3904
 from Problems.problem3913 import Problem3913
 from Problems.problem3917 import Problem3917
 from Problems.problem3942 import Problem3942
+from Problems.problem3946 import Problem3946
 from Problems.problem3951 import Problem3951
 from Problems.problem3968 import Problem3968
 from Problems.problem3974 import Problem3974
@@ -1772,6 +1773,7 @@ __all__ = ['Problem1',
 'Problem3913',
 'Problem3917',
 'Problem3942',
+'Problem3946',
 'Problem3951',
 'Problem3968',
 'Problem3974',
