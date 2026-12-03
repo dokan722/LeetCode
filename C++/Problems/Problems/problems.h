@@ -549,6 +549,7 @@
 #include "problem_2492.h"
 #include "problem_2507.h"
 #include "problem_2515.h"
+#include "problem_2525.h"
 #include "problem_2528.h"
 #include "problem_2530.h"
 #include "problem_2536.h"

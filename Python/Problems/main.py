@@ -1,7 +1,7 @@
 from Problems import *
 import resources
 
-problem = Problem3946()
+problem = Problem2525()
 
 if problem.test():
     print()

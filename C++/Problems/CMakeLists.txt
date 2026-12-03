@@ -1780,4 +1780,6 @@ add_executable(Problems main.cpp
         Problems/problem_1539.h
         Problems/problem_3946.cpp
         Problems/problem_3946.h
+        Problems/problem_2525.cpp
+        Problems/problem_2525.h
 )
