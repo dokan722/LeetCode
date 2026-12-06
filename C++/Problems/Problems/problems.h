@@ -61,6 +61,7 @@
 #include "problem_328.h"
 #include "problem_334.h"
 #include "problem_342.h"
+#include "problem_344.h"
 #include "problem_383.h"
 #include "problem_386.h"
 #include "problem_394.h"

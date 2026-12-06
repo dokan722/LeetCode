@@ -65,6 +65,7 @@ from Problems.problem326 import Problem326
 from Problems.problem328 import Problem328
 from Problems.problem334 import Problem334
 from Problems.problem342 import Problem342
+from Problems.problem344 import Problem344
 from Problems.problem383 import Problem383
 from Problems.problem386 import Problem386
 from Problems.problem394 import Problem394
@@ -958,6 +959,7 @@ __all__ = ['Problem1',
 'Problem328',
 'Problem334',
 'Problem342',
+'Problem344',
 'Problem383',
 'Problem386',
 'Problem394',
