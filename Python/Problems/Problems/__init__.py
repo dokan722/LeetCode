@@ -426,6 +426,7 @@ from Problems.problem1936 import Problem1936
 from Problems.problem1942 import Problem1942
 from Problems.problem1953 import Problem1953
 from Problems.problem1957 import Problem1957
+from Problems.problem1961 import Problem1961
 from Problems.problem1962 import Problem1962
 from Problems.problem1963 import Problem1963
 from Problems.problem1967 import Problem1967
@@ -461,6 +462,7 @@ from Problems.problem2078 import Problem2078
 from Problems.problem2079 import Problem2079
 from Problems.problem2081 import Problem2081
 from Problems.problem2087 import Problem2087
+from Problems.problem2088 import Problem2088
 from Problems.problem2089 import Problem2089
 from Problems.problem2090 import Problem2090
 from Problems.problem2091 import Problem2091
@@ -1321,6 +1323,7 @@ __all__ = ['Problem1',
 'Problem1942',
 'Problem1953',
 'Problem1957',
+'Problem1961',
 'Problem1962',
 'Problem1963',
 'Problem1967',
@@ -1356,6 +1359,7 @@ __all__ = ['Problem1',
 'Problem2079',
 'Problem2081',
 'Problem2087',
+'Problem2088',
 'Problem2089',
 'Problem2090',
 'Problem2091',
