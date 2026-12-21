@@ -410,6 +410,7 @@
 #include "problem_1930.h"
 #include "problem_1935.h"
 #include "problem_1936.h"
+#include "problem_3941.h"
 #include "problem_1942.h"
 #include "problem_1953.h"
 #include "problem_1957.h"
