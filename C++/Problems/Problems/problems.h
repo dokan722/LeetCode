@@ -503,6 +503,7 @@
 #include "problem_2256.h"
 #include "problem_2257.h"
 #include "problem_2260.h"
+#include "problem_2262.h"
 #include "problem_2264.h"
 #include "problem_2270.h"
 #include "problem_2273.h"
