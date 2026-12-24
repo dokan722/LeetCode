@@ -2,7 +2,7 @@
 using Problems.Problems;
 
 
-var problem = new _2262();
+var problem = new _1684();
 
 if (problem.Test())
 {
